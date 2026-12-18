@@ -1,0 +1,57 @@
+﻿SHARE-ALIKE COMMERCIAL LICENSE (SACL) v1.0
+
+
+Copyright (c) 2026 Tarun Choudhary ("Licensor"). All rights reserved except as granted below.
+
+
+DRAFT NOTICE: This is a custom source-available license. It is NOT the GNU AGPL and NOT an OSI "open source" license. Have a lawyer review it before relying on it.
+
+
+1. WHAT THIS COVERS
+This license applies to any work (code, text, assets, documentation) whose repository, file or notice says it is licensed under the Share-Alike Commercial License (SACL), or includes this license text (the "Software"). The Licensor may use SACL for many different projects. It covers only the original material written by the Licensor in each of them. Third-party components bundled or loaded by the Software (for example Pyodide and CodeMirror in the Licensor's web projects) are not covered. They stay under their own licenses, which still apply to them. The Licensor claims no rights over them.
+
+
+2. FREE USE
+You may view, run, copy and modify the Software for personal, educational, research and other Non-Commercial Use, free of charge, under the conditions in Section 3.
+"Non-Commercial Use" means use that does not produce Revenue for you or for anyone you work for.
+
+
+3. SOURCE-SHARING (AGPL-STYLE)
+If you modify the Software, or you run it (modified or not) so that other people can use it over a network or by any other means, or you distribute it, then you must:
+a) Publish the complete corresponding source code of your version, including all your changes and any code that is combined with it into one work, free of charge, to every person who uses it or receives it.
+b) License that source under this license (SACL) or a later version of it.
+c) Keep this license text, the copyright notice and the attribution to the Licensor in the source and in a clearly visible place in the user interface (for a website, a footer or about page).
+d) Mark your changes and give their dates.
+Private modified use that is never shared with or made available to anyone else does not trigger this section.
+
+
+4. COMMERCIAL USE AND REVENUE SHARE
+"Commercial Use" means using, hosting, selling, sublicensing or distributing the Software, or any work based on it, in a way that earns Revenue, directly or indirectly. This includes ads, subscriptions, paid plans, paid services, sponsorships, donations tied to the service, and use inside a paid product.
+Commercial Use is allowed only if you meet Section 3 AND pay the Licensor 3.5% of Gross Revenue, as follows.
+a) "Revenue" means all money and other value you receive that comes from, or is reasonably linked to, the Software or any work based on it.
+b) "Gross Revenue" means the Revenue of the product or service that uses the Software, before deducting any costs, expenses or income taxes. Sales taxes and VAT or GST collected for the government, and amounts refunded to customers, are not counted. Where the Software is only part of a larger product or service, Gross Revenue means the Revenue of that whole product or service. Revenue received from related parties counts at fair market value.
+c) If Gross Revenue is zero for a period, no payment is due for that period.
+d) Payment is due within 30 days after the end of each calendar quarter, in the currency you received, with a short written statement showing Gross Revenue and the payment calculation.
+e) You must keep accurate records of Gross Revenue for 5 years. Once per calendar year, the Licensor may ask in writing for basic proof of Revenue (for example bank, payment-processor or accounting statements, or a summary signed by you or your accountant) for any period in the last 5 years, and you must provide it within 30 days. Any underpayment bears interest at 1.5% per month, or the legal maximum if lower. If the proof shows an underpayment of more than 5%, you also pay the reasonable cost of checking it.
+f) Contact the Licensor at mail.tarunchoudhary@gmail.com for payment details.
+g) The Licensor may agree different terms in a separate written agreement signed by the Licensor. Nothing else changes these terms.
+
+
+5. NO SUBLICENSING, NO RELICENSING
+You may not sublicense the Software, or remove or hide this license, except as Section 3(b) requires. Anyone who receives the Software from you gets it from the Licensor under this license directly.
+
+
+6. TERMINATION
+If you break this license, your rights end automatically. They come back if you fix the breach within 30 days of notice, and pay anything owed. Repeat breaches may end your rights for good. Sections 1, 4(e), 7, 8 and 9 survive termination.
+
+
+7. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+
+8. LIMIT OF LIABILITY
+TO THE MAXIMUM EXTENT ALLOWED BY LAW, THE LICENSOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+
+9. GENERAL
+This license is governed by the laws of India, and the courts at Jaipur, Rajasthan have exclusive jurisdiction. If a part of this license is unenforceable, the rest stays in force. This license is the whole agreement about the Software unless you sign a separate one with the Licensor.
